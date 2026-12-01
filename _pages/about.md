@@ -120,7 +120,7 @@ Jianming Ma, Rongjun Jin, Xiaxi Si, **Yang Zhang**, Yue Gao.  [Paper](https://ar
 
 
 <!-- P3 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/P3.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/P3.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [P3: Probabilistic Policy Propagation for Stable VAE-Based Robot Learning](https://arxiv.org/pdf/2607.25541)
